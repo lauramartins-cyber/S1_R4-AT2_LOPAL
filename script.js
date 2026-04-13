@@ -1,7 +1,10 @@
-let numero = Number(prompt("Digite um número: "));
+let valor = prompt("Valor da compra");
 
-if (numero % 2 == 0) {
-    alert("O número é par");
+if (valor >= 150) {
+    let final = valor * 0.98; //tira 2%
+    alert("Com descontos: R$ " + final);
+
 } else {
-    alert("O número é ímpar.");
+let cashback = valor * 0.02; //2% de volta
+alert("Valor: R$ " + valor + " cashback: R$ " + cashback);
 }
